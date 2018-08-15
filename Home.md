@@ -72,3 +72,5 @@ The would-be data framework is
 {"price": "11124", "amount": "1.763", "timestamp": "1516985025.0"}]
 * col 6 [F]: time stamp
   * > e.g. 2018-01-26 17:43:45
+  * > be careful: the items are not fully in chronological order  
+    > * e.g. Row 3, 4, and 5 is not in chronological order
