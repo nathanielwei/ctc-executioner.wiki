@@ -43,7 +43,7 @@ The would-be data framework is
 {"price": "11049", "amount": "7.6", "timestamp": "1516985025.0"},  
 {"price": "11047", "amount": "1", "timestamp": "1516985025.0"},  
 {"price": "11045", "amount": "0.9006", "timestamp": "1516985025.0"}]
-* col 7 [G]: limit order book for sell side
+* col 7 [H]: limit order book for sell side
   * > in one cell, it is a **list** contains several "**dictionary**"(s):  
 [{"price": "**11082**", "amount": "1.32741135", "timestamp": "1516985025.0"},  
 {"price": "11083", "amount": "0.9076885", "timestamp": "1516985025.0"},  
@@ -70,3 +70,5 @@ The would-be data framework is
 {"price": "11122", "amount": "7.45", "timestamp": "1516985025.0"},  
 {"price": "11123", "amount": "1.127", "timestamp": "1516985025.0"},  
 {"price": "11124", "amount": "1.763", "timestamp": "1516985025.0"}]
+* col 6 [F]: time stamp
+  * > e.g. 2018-01-26 17:43:45
